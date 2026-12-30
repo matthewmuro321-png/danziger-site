@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "description": "Licensed stock photography of illustrative subjects. Photographs do not represent the firm, actual clients, matters or personnel.",
   "license_info": "The Pexels license allows commercial website use and adaptations without mandatory attribution; the source links credit photographers.",
   "photos": [
@@ -15,11 +15,11 @@
     },
     {
       "practice": "brand",
-      "asset": "heroes/photo-design-samples.jpg",
-      "creator": "Kaboompics",
-      "source_url": "https://www.pexels.com/photo/close-up-of-hand-working-with-fabric-samples-4968694/",
-      "publication_date": "2020-07-27",
-      "capture_metadata": "2020-07-22, Canon EOS 5D Mark IV",
+      "asset": "heroes/photo-fashion-showroom.jpg",
+      "creator": "Arina Krasnikova",
+      "source_url": "https://www.pexels.com/photo/clothes-hanging-on-a-boutique-5418897/",
+      "publication_date": "2020-09-22",
+      "capture_metadata": "2020-09-09, Nikon D750",
       "license": "https://www.pexels.com/license/",
       "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
     },
@@ -55,11 +55,11 @@
     },
     {
       "practice": "family-office",
-      "asset": "heroes/photo-investment-review.jpg",
-      "creator": "Tiger Lily",
-      "source_url": "https://www.pexels.com/photo/people-in-the-meeting-holding-documents-7109315/",
-      "publication_date": "2021-03-11",
-      "capture_metadata": "2021-02-21, Nikon D850",
+      "asset": "heroes/photo-private-workspace.jpg",
+      "creator": "Arina Krasnikova",
+      "source_url": "https://www.pexels.com/photo/laptop-on-a-desk-5710687/",
+      "publication_date": "2020-10-27",
+      "capture_metadata": "2020-09-29, Nikon D750",
       "license": "https://www.pexels.com/license/",
       "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
     },
@@ -75,11 +75,11 @@
     },
     {
       "practice": "ma",
-      "asset": "heroes/photo-transaction-documents.jpg",
-      "creator": "Pavel Danilyuk",
-      "source_url": "https://www.pexels.com/photo/people-doing-paperwork-at-a-desk-8152735/",
-      "publication_date": "2021-06-01",
-      "capture_metadata": "2021-05-15, Nikon Z 5",
+      "asset": "heroes/photo-business-discussion.jpg",
+      "creator": "Werner Pfennig",
+      "source_url": "https://www.pexels.com/photo/men-standing-beside-glass-window-6950120/",
+      "publication_date": "2021-02-25",
+      "capture_metadata": "2021-02-11, Canon EOS 5D Mark IV",
       "license": "https://www.pexels.com/license/",
       "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
     },
