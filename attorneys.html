@@ -16,6 +16,8 @@
 <style>
     .attorney-portrait { margin:0 0 1.5rem; width:100%;max-width:220px; }
     .attorney-portrait img { width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;display:block;border:1px solid var(--rule); }
+    .attorney-portrait--closer { aspect-ratio:4/5; overflow:hidden; }
+    .attorney-portrait--closer img { transform:scale(1.2);transform-origin:50% 25%; }
     .attorney-portrait--kate { aspect-ratio:4/5; overflow:hidden; }
     .attorney-portrait--kate img { object-position:50% 36%; transform:scale(1.15);transform-origin:center; }
     .attorney-portrait figcaption { font-size:.63rem;color:var(--ink-muted);line-height:1.35;margin-top:.35rem; }
@@ -95,7 +97,7 @@
 
         <article class="attorney" id="thomas-danziger">
           <div class="attorney-meta">
-            <figure class="attorney-portrait"><img src="assets/img/attorneys/thomas-danziger.jpg" alt="AI-assisted portrait of Thomas C. Danziger" loading="lazy" width="800" height="1000" /></figure>
+            <figure class="attorney-portrait attorney-portrait--closer"><img src="assets/img/attorneys/thomas-danziger.jpg" alt="AI-assisted portrait of Thomas C. Danziger" loading="lazy" width="800" height="1000" /></figure>
             <h3 class="attorney-name">Thomas C. Danziger</h3>
             <p class="attorney-role">Partner</p>
             <a href="mailto:thomas@danziger.com" class="attorney-email">thomas@danziger.com</a>
@@ -125,7 +127,7 @@
 
         <article class="attorney" id="charles-danziger">
           <div class="attorney-meta">
-            <figure class="attorney-portrait"><img src="assets/img/attorneys/charles-danziger.jpg" alt="AI-assisted portrait of Charles T. Danziger" loading="lazy" width="800" height="1000" /></figure>
+            <figure class="attorney-portrait attorney-portrait--closer"><img src="assets/img/attorneys/charles-danziger.jpg" alt="AI-assisted portrait of Charles T. Danziger" loading="lazy" width="800" height="1000" /></figure>
             <h3 class="attorney-name">Charles T. Danziger</h3>
             <p class="attorney-role">Partner</p>
             <a href="mailto:charles@danziger.com" class="attorney-email">charles@danziger.com</a>
