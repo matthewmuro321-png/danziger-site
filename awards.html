@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=16" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=17" />
 </head>
 <body>
 
@@ -46,8 +46,8 @@
           <a href="contact.html">Contact</a>
         </nav>
         <div class="lang-toggle" aria-label="Translations">
-          <a href="assets/docs/japanese.pdf" target="_blank" rel="noopener" title="Japanese (PDF)">日本語</a>
-          <a href="assets/docs/korean.pdf" target="_blank" rel="noopener" title="Korean (PDF)">한국어</a>
+          <a href="japanese.html" title="Japanese" hreflang="ja">日本語</a>
+          <a href="korean.html" title="Korean" hreflang="ko">한국어</a>
         </div>
       </div>
       <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" onclick="var h=this.closest('.site-header');h.classList.toggle('menu-open');this.setAttribute('aria-expanded',h.classList.contains('menu-open'))">
@@ -319,9 +319,10 @@
         <div class="footer-col">
           <h4>Translations</h4>
           <ul>
-            <li><a href="assets/docs/japanese.pdf" target="_blank" rel="noopener">日本語 &middot; Japanese</a></li>
-            <li><a href="assets/docs/korean.pdf" target="_blank" rel="noopener">한국어 &middot; Korean</a></li>
+            <li><a href="japanese.html" hreflang="ja">日本語 &middot; Japanese</a></li>
+            <li><a href="korean.html" hreflang="ko">한국어 &middot; Korean</a></li>
             <li><a href="contact.html#disclaimer">Disclaimer</a></li>
+            <li><a href="privacy.html">Privacy Notice</a></li>
           </ul>
         </div>
       </div>
@@ -332,81 +333,5 @@
       </div>
     </div>
   </footer>
-
-
-  <!-- ddm-motion: scroll reveals, hero parallax, header state -->
-  <script>
-  (function () {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    document.documentElement.classList.add('js-motion');
-
-    /* Reveal targets. GROUPS stagger by sibling position; SINGLES rise alone. */
-    var GROUPS = ['.centers-grid > li', '.client-grid > li', '.recognition-grid > *',
-      '.testimonials-grid > *', '.counsel-list > li', '.lead-attorneys > li',
-      '.awards-badges > *', '.service-list > li', '.matter-list > li',
-      '.insights-list > li', '.hero-text > *', '.two-col > p',
-      '.cta .container > *', '.page-header .container > *', '.contact-grid > *'];
-    var SINGLES = ['.section-header', '.practice', '.attorney', '.award',
-      '.article-item', '.prose > p', '.anchor-nav', '.more-link', '.contact-form',
-      '.client-note', '.legal-note', '.placeholder-block', '.disclaimer'];
-
-    var tagged = [];
-    function tag(el, delay) {
-      if (el.classList.contains('rv')) return;
-      el.classList.add('rv');
-      if (delay) el.style.setProperty('--rvd', delay + 'ms');
-      tagged.push(el);
-    }
-    GROUPS.forEach(function (s) {
-      document.querySelectorAll(s).forEach(function (el) {
-        var i = 0, sib = el;
-        while ((sib = sib.previousElementSibling)) i++;
-        tag(el, Math.min(i, 6) * 60);
-      });
-    });
-    SINGLES.forEach(function (s) {
-      document.querySelectorAll(s).forEach(function (el) { tag(el, 0); });
-    });
-
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-        });
-      }, { threshold: 0.1, rootMargin: '0px 0px -7% 0px' });
-      tagged.forEach(function (el) { io.observe(el); });
-    } else {
-      tagged.forEach(function (el) { el.classList.add('in'); });
-    }
-
-    /* Hero parallax + header scroll state, one rAF-throttled pass. */
-    var header = document.querySelector('.site-header');
-    var px = [];
-    document.querySelectorAll('.hero-image img').forEach(function (img) {
-      img.classList.add('px-img');
-      px.push(img);
-    });
-
-    var ticking = false;
-    function frame() {
-      ticking = false;
-      if (header) header.classList.toggle('is-scrolled', window.scrollY > 8);
-      var vh = window.innerHeight;
-      px.forEach(function (img) {
-        var r = img.parentElement.getBoundingClientRect();
-        if (r.bottom < -100 || r.top > vh + 100) return;
-        var p = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2);
-        if (p > 1) p = 1; else if (p < -1) p = -1;
-        img.style.transform = 'translate3d(0,' + (p * 5).toFixed(3) + '%,0) scale(1.12)';
-      });
-    }
-    function onScroll() {
-      if (!ticking) { ticking = true; window.requestAnimationFrame(frame); }
-    }
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll, { passive: true });
-    frame();
-  })();
-  </script>
 </body>
 </html>

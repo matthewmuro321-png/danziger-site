@@ -263,28 +263,5 @@
   <span class="fb-name">Danziger, Danziger &amp; Muro, LLP</span>
   This material is provided as a general educational resource and does not constitute legal advice, and using it does not create an attorney-client relationship. &copy; 2026 Danziger, Danziger &amp; Muro, LLP &middot; 445 Park Avenue, New York.
 </div>
-
-  <!-- ddm-motion: header load-in (reading pages stay otherwise still) -->
-  <style>
-    @media (prefers-reduced-motion: no-preference) {
-      html.js-motion .eyebrow, html.js-motion h1.title,
-      html.js-motion .deck, html.js-motion .standfirst, html.js-motion .meta {
-        opacity: 0;
-        animation: ddmRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-      }
-      html.js-motion h1.title { animation-delay: 0.08s; }
-      html.js-motion .deck, html.js-motion .standfirst { animation-delay: 0.16s; }
-      html.js-motion .meta { animation-delay: 0.24s; }
-      @keyframes ddmRise {
-        from { opacity: 0; transform: translateY(14px); }
-        to { opacity: 1; transform: none; }
-      }
-    }
-  </style>
-  <script>
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.documentElement.classList.add('js-motion');
-    }
-  </script>
 </body>
 </html>

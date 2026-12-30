@@ -43,7 +43,7 @@
 html {
   font-size: 19px;
   -webkit-text-size-adjust: 100%;
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
 }
 
 body {
@@ -2036,39 +2036,6 @@ strong { font-weight: 600; }
   letter-spacing: 0.18em;
   color: var(--ink-muted);
   flex-shrink: 0;
-}
-
-/* ── Motion: scroll reveals, hero parallax, header state ──
-      Applied only when the inline motion script adds .js-motion
-      to <html>, and never under prefers-reduced-motion. No-JS
-      visitors see the page fully static and fully visible. */
-@media (prefers-reduced-motion: no-preference) {
-  html.js-motion .rv {
-    opacity: 0;
-    transform: translateY(16px);
-    transition:
-      opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
-      transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-    transition-delay: var(--rvd, 0ms);
-  }
-
-  html.js-motion .rv.in {
-    opacity: 1;
-    transform: none;
-  }
-
-  html.js-motion .px-img {
-    transform: scale(1.12);
-    will-change: transform;
-  }
-
-  html.js-motion .site-header {
-    transition: box-shadow 0.45s ease;
-  }
-
-  html.js-motion .site-header.is-scrolled {
-    box-shadow: 0 1px 22px rgba(14, 35, 64, 0.08);
-  }
 }
 
 /* ── Micro-interactions (global reduced-motion rule above
