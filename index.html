@@ -17,6 +17,18 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" />
   <link rel="stylesheet" href="assets/css/styles.css?v=19" />
   <style>.industry-grid .center-card{min-height:0;height:100%;padding:2rem 2rem 1.8rem}.industry-grid .center-card .summary{margin-bottom:1rem}.industry-grid .center-card .more{margin-top:auto}@media(max-width:900px){.industry-grid .center-card{padding:1.5rem}}</style>
+  <!-- Legacy WordPress query URLs preserved during migration. -->
+  <script>
+  (function () {
+    var q=new URLSearchParams(location.search), p=q.get('p'), m=q.get('m'), c=q.get('cat');
+    var ids=new Set([701,590,588,593,587,586,585,584,583,580,581,578,577,575,576,574,504,485,478,467,426,439,421,410,406,404,400,378,371,368,366,338,335,316,333,330,325,282,285,161,156,572,39,573,44,38,571,36,76,569,31,570,568,33,567,566,565,564,563,562,561,560,559,558,557,556,555,79,83,71,70,69,68,67,66,65,64,63,62,61,60]), months=new Set(["202309","201608","201605","201604","201603","201601","201511","201510","201509","201407","201407","201406","201405","201404","201404","201404","201403","201305","201303","201301","201210","201206","201204","201202","201112","201110","201106","201104","201102","201012","201010","201007","201004","201003","201002","200912","200910","200906","200904","200902","200901","200812","200810","200808","200806","200804","200802","200801","200710","200708","200702","200702","200612","200611","200610","200608","200605","200603","200601","200511","200509","200505","200503","200501","200411","200409","200406","200405","200404","200403","200402","200401","200312","200311","200310","200307","200306","200305","200303","200302","200301"]);
+    var target=null;
+    if(p && /^\d+$/.test(p) && ids.has(Number(p))) target='article-archive.html#post-'+Number(p);
+    else if(m && /^\d{6}$/.test(m) && months.has(m)) target='article-archive.html#year-'+m.slice(0,4);
+    else if(c && /^[1-7]$/.test(c)) target='article-archive.html';
+    if(target) location.replace(target);
+  })();
+  </script>
 </head>
 <body>
 

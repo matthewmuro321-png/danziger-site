@@ -1,0 +1,117 @@
+{
+  "checked": "2026-12-29",
+  "description": "Licensed stock photography of illustrative subjects. Photographs do not represent the firm, actual clients, matters or personnel.",
+  "license_info": "The Pexels license allows commercial website use and adaptations without mandatory attribution; the source links credit photographers.",
+  "photos": [
+    {
+      "practice": "art",
+      "asset": "heroes/photo-art-gallery.jpg",
+      "creator": "ArtHouse Studio",
+      "source_url": "https://www.pexels.com/photo/paintings-and-sculptures-in-museum-4588835/",
+      "publication_date": "2020-06-07",
+      "capture_metadata": "2018-04-06, Fujifilm GFX 50S",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    },
+    {
+      "practice": "brand",
+      "asset": "heroes/photo-design-samples.jpg",
+      "creator": "Kaboompics",
+      "source_url": "https://www.pexels.com/photo/close-up-of-hand-working-with-fabric-samples-4968694/",
+      "publication_date": "2020-07-27",
+      "capture_metadata": "2020-07-22, Canon EOS 5D Mark IV",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    },
+    {
+      "practice": "governance",
+      "asset": "heroes/photo-boardroom.jpg",
+      "creator": "Mikhail Nilov",
+      "source_url": "https://www.pexels.com/photo/empty-seats-inside-a-conference-room-9300769/",
+      "publication_date": "2021-08-24",
+      "capture_metadata": "2021-06-20, Sony ILCE-7M3",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    },
+    {
+      "practice": "corporate",
+      "asset": "heroes/photo-corporate-review.jpg",
+      "creator": "Mikhail Nilov",
+      "source_url": "https://www.pexels.com/photo/business-people-discussing-about-documents-8297652/",
+      "publication_date": "2021-06-11",
+      "capture_metadata": "2021-04-17, Sony ILCE-7M3",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    },
+    {
+      "practice": "employment",
+      "asset": "heroes/photo-contract-signing.jpg",
+      "creator": "Mikhail Nilov",
+      "source_url": "https://www.pexels.com/photo/a-person-signing-a-document-in-close-up-shot-8730987/",
+      "publication_date": "2021-07-13",
+      "capture_metadata": "2021-05-30, Nikon D750",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    },
+    {
+      "practice": "family-office",
+      "asset": "heroes/photo-investment-review.jpg",
+      "creator": "Tiger Lily",
+      "source_url": "https://www.pexels.com/photo/people-in-the-meeting-holding-documents-7109315/",
+      "publication_date": "2021-03-11",
+      "capture_metadata": "2021-02-21, Nikon D850",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    },
+    {
+      "practice": "hospitality",
+      "asset": "heroes/photo-restaurant-tables.jpg",
+      "creator": "Jonathan Cooper",
+      "source_url": "https://www.pexels.com/photo/empty-seats-inside-a-restaurant-8951877/",
+      "publication_date": "2021-07-28",
+      "capture_metadata": "2021-07-26, Canon EOS 5D Mark III",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    },
+    {
+      "practice": "ma",
+      "asset": "heroes/photo-transaction-documents.jpg",
+      "creator": "Pavel Danilyuk",
+      "source_url": "https://www.pexels.com/photo/people-doing-paperwork-at-a-desk-8152735/",
+      "publication_date": "2021-06-01",
+      "capture_metadata": "2021-05-15, Nikon Z 5",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    },
+    {
+      "practice": "real-estate",
+      "asset": "heroes/photo-commercial-facade.jpg",
+      "creator": "Maxime LEVREL",
+      "source_url": "https://www.pexels.com/photo/building-with-glass-facade-6431296/",
+      "publication_date": "2021-01-07",
+      "capture_metadata": "2019-11-11, Nikon D3100",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    },
+    {
+      "practice": "startups",
+      "asset": "heroes/photo-venture-studio.jpg",
+      "creator": "Tima Miroshnichenko",
+      "source_url": "https://www.pexels.com/photo/person-people-building-desk-6614794/",
+      "publication_date": "2021-01-27",
+      "capture_metadata": "Pre-2022 publication; capture metadata not supplied",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    },
+    {
+      "practice": "luxury-retail",
+      "asset": "heroes/photo-luxury-textiles.jpg",
+      "creator": "cottonbro studio",
+      "source_url": "https://www.pexels.com/photo/woman-choosing-from-fabric-swatches-6580010/",
+      "publication_date": "2021-01-23",
+      "capture_metadata": "2020-12-17, Fujifilm X-T4",
+      "license": "https://www.pexels.com/license/",
+      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+    }
+  ]
+}

@@ -1,0 +1,2169 @@
+{
+  "source": "https://danziger.com/index.php?rest_route=/wp/v2/posts&per_page=100",
+  "verified_post_count": 81,
+  "legacy_query_routes": {
+    "/?p={id}": "/article-archive.html#post-{id}",
+    "/?m={YYYYMM}": "/article-archive.html#year-{YYYY}",
+    "/?cat={id}": "/article-archive.html"
+  },
+  "note": "WordPress post dates are separate from verified publication dates. Original firm archives are linked only while the production website retains its WordPress content. Preserve original host or establish rights-cleared original content archive before switching production. No article text reproduced here.",
+  "posts": [
+    {
+      "wordpress_post_id": 701,
+      "title": "Pop Quiz on Selling Artwork in Korea",
+      "archive_date": "2023-09-18",
+      "slug": "pop-quiz-on-selling-artwork-in-korea",
+      "original_url": "https://danziger.com/?p=701",
+      "original_url_http_status": "200 https://danziger.com/?p=701",
+      "legacy_path": "/?p=701",
+      "destination": "/article-archive.html#post-701",
+      "publisher": "Artnet News",
+      "verified_byline": "Charles Danziger, Thomas C. Danziger and Kate Yuhkyoung Rhie",
+      "verified_publisher_url": "https://news.artnet.com/market/selling-art-in-korea-quiz-2357097",
+      "verified_publisher_date": "2023-09-01",
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "https://danziger.com/wp-content/uploads/2023/09/Ahead-of-Frieze-Seoul-Three-Art-Lawyers-Offer-Hints-on-the-Ins-and-Outs-of-Selling-Art-in-Korea-1.pdf",
+          "http_check": "206 application/pdf https://danziger.com/wp-content/uploads/2023/09/Ahead-of-Frieze-Seoul-Three-Art-Lawyers-Offer-Hints-on-the-Ins-and-Outs-of-Selling-Art-in-Korea-1.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://danziger.com/",
+        "http://danzigerart.com/",
+        "https://danziger.com/wp-content/uploads/2023/09/Ahead-of-Frieze-Seoul-Three-Art-Lawyers-Offer-Hints-on-the-Ins-and-Outs-of-Selling-Art-in-Korea-1.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 590,
+      "title": "On the Case: Everything You Need to Know About Creating a Virtual Reality Tour",
+      "archive_date": "2016-08-02",
+      "slug": "on-the-case-everything-you-need-to-know-about-creating-a-virtual-reality-tour",
+      "original_url": "https://danziger.com/?p=590",
+      "original_url_http_status": "200 https://danziger.com/?p=590",
+      "legacy_path": "/?p=590",
+      "destination": "/article-archive.html#post-590",
+      "publisher": "Artnet News",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": "https://news.artnet.com/art-world/virtual-reality-588611",
+      "verified_publisher_date": "2016-08-02",
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2016-08-artnet.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2016-08-artnet.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2016-08-artnet.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 588,
+      "title": "Brothers in Law: Augmented Reality",
+      "archive_date": "2016-05-28",
+      "slug": "brothers-in-law-augmented-reality",
+      "original_url": "https://danziger.com/?p=588",
+      "original_url_http_status": "200 https://danziger.com/?p=588",
+      "legacy_path": "/?p=588",
+      "destination": "/article-archive.html#post-588",
+      "publisher": null,
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2016-05.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2016-05.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2016-05.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2016-05.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 593,
+      "title": "Augmented Reality & the Museum Grumpasaurus",
+      "archive_date": "2016-04-06",
+      "slug": "augmented-reality-the-museum-grumpasaurus",
+      "original_url": "https://danziger.com/?p=593",
+      "original_url_http_status": "200 https://danziger.com/?p=593",
+      "legacy_path": "/?p=593",
+      "destination": "/article-archive.html#post-593",
+      "publisher": null,
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2016-spring.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2016-spring.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2016-spring.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 587,
+      "title": "Brothers in Law: A Photographer’s Artistic Freedom v. an Individual’s Rights to Privacy",
+      "archive_date": "2016-03-26",
+      "slug": "brothers-in-law-a-photographers-artistic-freedom-v-an-individuals-rights-to-privacy",
+      "original_url": "https://danziger.com/?p=587",
+      "original_url_http_status": "200 https://danziger.com/?p=587",
+      "legacy_path": "/?p=587",
+      "destination": "/article-archive.html#post-587",
+      "publisher": null,
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2016-03.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2016-03.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2016-03.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 586,
+      "title": "Satisfaction Guaranteed: Brothers in Law on Commissioning a Work of Art",
+      "archive_date": "2016-01-23",
+      "slug": "satisfaction-guaranteed-brothers-in-law-on-commissioning-a-work-of-art",
+      "original_url": "https://danziger.com/?p=586",
+      "original_url_http_status": "200 https://danziger.com/?p=586",
+      "legacy_path": "/?p=586",
+      "destination": "/article-archive.html#post-586",
+      "publisher": null,
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2016-01.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2016-01.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2016-01.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 585,
+      "title": "Brothers in Law: When Conceptual Art Certificates of Authenticity Go Up in Smoke",
+      "archive_date": "2015-11-20",
+      "slug": "brothers-in-law-when-conceptual-art-certificates-of-authenticity-go-up-in-smoke",
+      "original_url": "https://danziger.com/?p=585",
+      "original_url_http_status": "200 https://danziger.com/?p=585",
+      "legacy_path": "/?p=585",
+      "destination": "/article-archive.html#post-585",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": "November 2015",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2015-11.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2015-11.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2015-11.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 584,
+      "title": "On the Case: The Law on Augmented Reality and Museums",
+      "archive_date": "2015-10-05",
+      "slug": "on-the-case-the-law-on-augmented-reality-and-museums",
+      "original_url": "https://danziger.com/?p=584",
+      "original_url_http_status": "200 https://danziger.com/?p=584",
+      "legacy_path": "/?p=584",
+      "destination": "/article-archive.html#post-584",
+      "publisher": "Artnet News",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": "https://news.artnet.com/market/augmented-reality-and-museums-336505",
+      "verified_publisher_date": "2015-10-05",
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2015-10-artnet.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2015-10-artnet.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2015-10-artnet.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 583,
+      "title": "Brothers in Law: What’s in a Name?: Legal Options When Authenticity is Challenged",
+      "archive_date": "2015-09-02",
+      "slug": "brothers-in-law-whats-in-a-name-legal-options-when-authenticity-is-challenged",
+      "original_url": "https://danziger.com/?p=583",
+      "original_url_http_status": "200 https://danziger.com/?p=583",
+      "legacy_path": "/?p=583",
+      "destination": "/article-archive.html#post-583",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2015-09.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2015-09.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2015-09.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2015-09.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 580,
+      "title": "Brothers In Law: Royalty Pains",
+      "archive_date": "2014-07-26",
+      "slug": "brothers-in-law-royalty-pains",
+      "original_url": "https://danziger.com/?p=580",
+      "original_url_http_status": "200 https://danziger.com/?p=580",
+      "legacy_path": "/?p=580",
+      "destination": "/article-archive.html#post-580",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": "July/August 2014",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2014-07.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2014-07.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2014-07.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 581,
+      "title": "VIDEO: Behind the Ivory Curtain",
+      "archive_date": "2014-07-06",
+      "slug": "video-behind-the-ivory-curtain",
+      "original_url": "https://danziger.com/?p=581",
+      "original_url_http_status": "200 https://danziger.com/?p=581",
+      "legacy_path": "/?p=581",
+      "destination": "/article-archive.html#post-581",
+      "publisher": "Artnet News",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": "https://news.artnet.com/market/video-behind-the-ivory-curtain-53560",
+      "verified_publisher_date": "2014-07-06",
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2014-07-artnet.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2014-07-artnet.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2014-07-artnet.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 578,
+      "title": "VIDEO: The Real Deal On Authenticity",
+      "archive_date": "2014-06-11",
+      "slug": "video-the-real-deal-on-authenticity",
+      "original_url": "https://danziger.com/?p=578",
+      "original_url_http_status": "200 https://danziger.com/?p=578",
+      "legacy_path": "/?p=578",
+      "destination": "/article-archive.html#post-578",
+      "publisher": "Artnet News",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": "https://news.artnet.com/market/video-the-real-deal-on-authenticity-38336",
+      "verified_publisher_date": "2014-06-11",
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [],
+      "original_content_links": [],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 577,
+      "title": "On the Case: The Real Deal on Authenticity",
+      "archive_date": "2014-05-08",
+      "slug": "on-the-case-the-real-deal-on-authenticity",
+      "original_url": "https://danziger.com/?p=577",
+      "original_url_http_status": "200 https://danziger.com/?p=577",
+      "legacy_path": "/?p=577",
+      "destination": "/article-archive.html#post-577",
+      "publisher": "Artnet News",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": "https://news.artnet.com/market/on-the-case-the-real-deal-on-authenticity-14695",
+      "verified_publisher_date": "2014-05-08",
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2014-05-artnet.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2014-05-artnet.pdf"
+        }
+      ],
+      "original_content_links": [
+        "https://news.artnet.com/market/on-the-case-exploring-real-world-art-law-issues-11677",
+        "http://www.danziger.com/brothersinlaw/2014-05-artnet.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 575,
+      "title": "On the Case: Exploring Real World Art Law Issues",
+      "archive_date": "2014-04-23",
+      "slug": "on-the-case-exploring-real-world-art-law-issues",
+      "original_url": "https://danziger.com/?p=575",
+      "original_url_http_status": "200 https://danziger.com/?p=575",
+      "legacy_path": "/?p=575",
+      "destination": "/article-archive.html#post-575",
+      "publisher": "Artnet News",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": "https://news.artnet.com/market/on-the-case-exploring-real-world-art-law-issues-11677",
+      "verified_publisher_date": "2014-04-23",
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2014-04-artnet",
+          "http_check": "404 text/html https://danziger.com/brothersinlaw/2014-04-artnet"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2014-04-artnet"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 576,
+      "title": "Brothers in Law on Corporate Affairs — When Art and Business Mix",
+      "archive_date": "2014-04-18",
+      "slug": "brothers-in-law-on-corporate-affairs-when-art-and-business-mix",
+      "original_url": "https://danziger.com/?p=576",
+      "original_url_http_status": "200 https://danziger.com/?p=576",
+      "legacy_path": "/?p=576",
+      "destination": "/article-archive.html#post-576",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": "May 2014",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2014-05.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2014-05.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2014-05.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 574,
+      "title": "Opportunity Knocks: Brothers in Law on Deaccessioning",
+      "archive_date": "2014-04-06",
+      "slug": "opportunity-knocks-brothers-in-law-on-deaccessioning",
+      "original_url": "https://danziger.com/?p=574",
+      "original_url_http_status": "200 https://danziger.com/?p=574",
+      "legacy_path": "/?p=574",
+      "destination": "/article-archive.html#post-574",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": "January 2014",
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2014-01.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2014-01.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2014-01.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2014-01.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 504,
+      "title": "Error Apparent: Brothers In Law on Mutual Mistake",
+      "archive_date": "2014-03-01",
+      "slug": "error-apparent-brothers-in-law-on-mutual-mistake",
+      "original_url": "https://danziger.com/?p=504",
+      "original_url_http_status": "200 https://danziger.com/?p=504",
+      "legacy_path": "/?p=504",
+      "destination": "/article-archive.html#post-504",
+      "publisher": null,
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2014-03.docx",
+          "http_check": "404 text/html https://danziger.com/brothersinlaw/2014-03.docx"
+        }
+      ],
+      "original_content_links": [
+        "http://www.blouinartinfo.com/artists/milton-avery-95",
+        "http://www.blouinartinfo.com/artists/4409-bernard-buffet",
+        "http://www.danziger.com/brothersinlaw/2014-03.docx"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 485,
+      "title": "Open Houses",
+      "archive_date": "2013-05-01",
+      "slug": "open-houses",
+      "original_url": "https://danziger.com/?p=485",
+      "original_url_http_status": "200 https://danziger.com/?p=485",
+      "legacy_path": "/?p=485",
+      "destination": "/article-archive.html#post-485",
+      "publisher": null,
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2013-05",
+          "http_check": "404 text/html https://danziger.com/brothersinlaw/2013-05"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2013-05"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 478,
+      "title": "After the Storm",
+      "archive_date": "2013-03-01",
+      "slug": "after-the-storm",
+      "original_url": "https://danziger.com/?p=478",
+      "original_url_http_status": "200 https://danziger.com/?p=478",
+      "legacy_path": "/?p=478",
+      "destination": "/article-archive.html#post-478",
+      "publisher": null,
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/",
+          "http_check": "403 text/html https://danziger.com/brothersinlaw/"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 467,
+      "title": "A Case of Good Taste",
+      "archive_date": "2013-01-05",
+      "slug": "a-case-of-good-taste-3",
+      "original_url": "https://danziger.com/?p=467",
+      "original_url_http_status": "200 https://danziger.com/?p=467",
+      "legacy_path": "/?p=467",
+      "destination": "/article-archive.html#post-467",
+      "publisher": null,
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/",
+          "http_check": "403 text/html https://danziger.com/brothersinlaw/"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 426,
+      "title": "Apples and Picassos",
+      "archive_date": "2012-10-01",
+      "slug": "apples-and-picassos",
+      "original_url": "https://danziger.com/?p=426",
+      "original_url_http_status": "200 https://danziger.com/?p=426",
+      "legacy_path": "/?p=426",
+      "destination": "/article-archive.html#post-426",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2012-10.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2012-10.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2012-10.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2012-10.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 439,
+      "title": "Multiple Intelligence",
+      "archive_date": "2012-06-01",
+      "slug": "multiple-intelligence",
+      "original_url": "https://danziger.com/?p=439",
+      "original_url_http_status": "200 https://danziger.com/?p=439",
+      "legacy_path": "/?p=439",
+      "destination": "/article-archive.html#post-439",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2012-06.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2012-06.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2012-06.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2012-06.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 421,
+      "title": "In Lien Times",
+      "archive_date": "2012-04-01",
+      "slug": "in-lien-times",
+      "original_url": "https://danziger.com/?p=421",
+      "original_url_http_status": "200 https://danziger.com/?p=421",
+      "legacy_path": "/?p=421",
+      "destination": "/article-archive.html#post-421",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2012-04.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2012-04.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2012-04.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2012-04.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 410,
+      "title": "Repatriation’s New Frontier",
+      "archive_date": "2012-02-01",
+      "slug": "repatriations-new-frontier",
+      "original_url": "https://danziger.com/?p=410",
+      "original_url_http_status": "200 https://danziger.com/?p=410",
+      "legacy_path": "/?p=410",
+      "destination": "/article-archive.html#post-410",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2012-02.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2012-02.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2012-02.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2012-02.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 406,
+      "title": "An Ounce of Protection",
+      "archive_date": "2011-12-01",
+      "slug": "an-ounce-of-protection",
+      "original_url": "https://danziger.com/?p=406",
+      "original_url_http_status": "200 https://danziger.com/?p=406",
+      "legacy_path": "/?p=406",
+      "destination": "/article-archive.html#post-406",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2011-12.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2011-12.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2011-12.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2011-12.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 404,
+      "title": "Casting a Version",
+      "archive_date": "2011-10-01",
+      "slug": "casting-a-version",
+      "original_url": "https://danziger.com/?p=404",
+      "original_url_http_status": "200 https://danziger.com/?p=404",
+      "legacy_path": "/?p=404",
+      "destination": "/article-archive.html#post-404",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2011-10.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2011-10.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2011-10.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2011-10.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 400,
+      "title": "Original Twin",
+      "archive_date": "2011-06-01",
+      "slug": "original-twin",
+      "original_url": "https://danziger.com/?p=400",
+      "original_url_http_status": "200 https://danziger.com/?p=400",
+      "legacy_path": "/?p=400",
+      "destination": "/article-archive.html#post-400",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2011-06.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2011-06.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2011-06.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2011-06.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 378,
+      "title": "Invested Interests",
+      "archive_date": "2011-04-01",
+      "slug": "invested-interests",
+      "original_url": "https://danziger.com/?p=378",
+      "original_url_http_status": "200 https://danziger.com/?p=378",
+      "legacy_path": "/?p=378",
+      "destination": "/article-archive.html#post-378",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2011-04.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2011-04.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2011-04.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2011-04.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 371,
+      "title": "Destructive Impulse",
+      "archive_date": "2011-02-01",
+      "slug": "destructive-impulse",
+      "original_url": "https://danziger.com/?p=371",
+      "original_url_http_status": "200 https://danziger.com/?p=371",
+      "legacy_path": "/?p=371",
+      "destination": "/article-archive.html#post-371",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": "February 2011",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [],
+      "original_content_links": [],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 368,
+      "title": "Abandonment Issues",
+      "archive_date": "2010-12-01",
+      "slug": "abandonment-issues",
+      "original_url": "https://danziger.com/?p=368",
+      "original_url_http_status": "200 https://danziger.com/?p=368",
+      "legacy_path": "/?p=368",
+      "destination": "/article-archive.html#post-368",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2010-12-01",
+      "verified_publication_issue": "December 2010",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2010-12.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2010-12.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2010-12.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 366,
+      "title": "Whose Painting Is It?",
+      "archive_date": "2010-10-01",
+      "slug": "whose-painting-is-it",
+      "original_url": "https://danziger.com/?p=366",
+      "original_url_http_status": "200 https://danziger.com/?p=366",
+      "legacy_path": "/?p=366",
+      "destination": "/article-archive.html#post-366",
+      "publisher": "Art+Auction",
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2010-10-01",
+      "verified_publication_issue": "October 2010",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2010-10.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2010-10.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2010-10.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 338,
+      "title": "Damage Control",
+      "archive_date": "2010-07-01",
+      "slug": "damage-control",
+      "original_url": "https://danziger.com/?p=338",
+      "original_url_http_status": "200 https://danziger.com/?p=338",
+      "legacy_path": "/?p=338",
+      "destination": "/article-archive.html#post-338",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2010-07-01",
+      "verified_publication_issue": "July/August 2010",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2010-07.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2010-07.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2010-07.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 335,
+      "title": "A Genuine Dispute",
+      "archive_date": "2010-04-01",
+      "slug": "a-genuine-dispute",
+      "original_url": "https://danziger.com/?p=335",
+      "original_url_http_status": "200 https://danziger.com/?p=335",
+      "legacy_path": "/?p=335",
+      "destination": "/article-archive.html#post-335",
+      "publisher": "Art+Auction",
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2010-04-01",
+      "verified_publication_issue": "April 2010",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2010-04.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2010-04.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2010-04.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 316,
+      "title": "Planting a Johns ‘Flag’ in a Private Collection",
+      "archive_date": "2010-03-18",
+      "slug": "planting-a-johns-flag-in-a-private-collection",
+      "original_url": "https://danziger.com/?p=316",
+      "original_url_http_status": "200 https://danziger.com/?p=316",
+      "legacy_path": "/?p=316",
+      "destination": "/article-archive.html#post-316",
+      "publisher": "The New York Times",
+      "verified_byline": "Carol Vogel",
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2010-03-18",
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [],
+      "original_content_links": [],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 333,
+      "title": "A Tale of Two Kitties",
+      "archive_date": "2010-02-01",
+      "slug": "a-tale-of-two-kitties",
+      "original_url": "https://danziger.com/?p=333",
+      "original_url_http_status": "200 https://danziger.com/?p=333",
+      "legacy_path": "/?p=333",
+      "destination": "/article-archive.html#post-333",
+      "publisher": "Art+Auction",
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2010-02-01",
+      "verified_publication_issue": "February 2010",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2010-02.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2010-02.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2010-02.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 330,
+      "title": "The Unkind Truth",
+      "archive_date": "2009-12-01",
+      "slug": "the-unkind-truth",
+      "original_url": "https://danziger.com/?p=330",
+      "original_url_http_status": "200 https://danziger.com/?p=330",
+      "legacy_path": "/?p=330",
+      "destination": "/article-archive.html#post-330",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2009-12-01",
+      "verified_publication_issue": "December 2009",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2009-12.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2009-12.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2009-12.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 325,
+      "title": "In Favor of Artists",
+      "archive_date": "2009-10-01",
+      "slug": "in-favor-of-artists",
+      "original_url": "https://danziger.com/?p=325",
+      "original_url_http_status": "200 https://danziger.com/?p=325",
+      "legacy_path": "/?p=325",
+      "destination": "/article-archive.html#post-325",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2009-10-01",
+      "verified_publication_issue": "October 2009",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2009-10.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2009-10.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2009-10.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 282,
+      "title": "Of Particular Import",
+      "archive_date": "2009-06-01",
+      "slug": "of-particular-import",
+      "original_url": "https://danziger.com/?p=282",
+      "original_url_http_status": "200 https://danziger.com/?p=282",
+      "legacy_path": "/?p=282",
+      "destination": "/article-archive.html#post-282",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2009-06-01",
+      "verified_publication_issue": "June 2009",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2009-06.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2009-06.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2009-06.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 285,
+      "title": "Restoration Drama",
+      "archive_date": "2009-04-01",
+      "slug": "restoration-drama",
+      "original_url": "https://danziger.com/?p=285",
+      "original_url_http_status": "200 https://danziger.com/?p=285",
+      "legacy_path": "/?p=285",
+      "destination": "/article-archive.html#post-285",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": "April 2009",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2009-04.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2009-04.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2009-04.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 161,
+      "title": "When Ishmael Called",
+      "archive_date": "2009-02-01",
+      "slug": "when-ishmael-called",
+      "original_url": "https://danziger.com/?p=161",
+      "original_url_http_status": "200 https://danziger.com/?p=161",
+      "legacy_path": "/?p=161",
+      "destination": "/article-archive.html#post-161",
+      "publisher": "Art+Auction",
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2009-02-01",
+      "verified_publication_issue": "February 2009",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2009-02.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2009-02.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2009-02.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 156,
+      "title": "Keizaikai Interview with Charles Danziger",
+      "archive_date": "2009-01-13",
+      "slug": "keizaikai-interview-with-charles-danziger",
+      "original_url": "https://danziger.com/?p=156",
+      "original_url_http_status": "200 https://danziger.com/?p=156",
+      "legacy_path": "/?p=156",
+      "destination": "/article-archive.html#post-156",
+      "publisher": "Keizaikai",
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2009-01-13",
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/KeizaikaiArticleJ-E.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/KeizaikaiArticleJ-E.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/KeizaikaiArticleJ-E.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 572,
+      "title": "The Shape Of Things",
+      "archive_date": "2008-12-01",
+      "slug": "the-shape-of-things",
+      "original_url": "https://danziger.com/?p=572",
+      "original_url_http_status": "200 https://danziger.com/?p=572",
+      "legacy_path": "/?p=572",
+      "destination": "/article-archive.html#post-572",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2008-12-01",
+      "verified_publication_issue": "December 2008",
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2008-12.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2008-12.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2008-12.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2008-12.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 39,
+      "title": "Crystal Clear",
+      "archive_date": "2008-10-01",
+      "slug": "crystal-clear",
+      "original_url": "https://danziger.com/?p=39",
+      "original_url_http_status": "200 https://danziger.com/?p=39",
+      "legacy_path": "/?p=39",
+      "destination": "/article-archive.html#post-39",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": "October 2008",
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2008-10.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2008-10.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2008-10.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2008-10.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 573,
+      "title": "You Can’t Take It With You",
+      "archive_date": "2008-08-01",
+      "slug": "47",
+      "original_url": "https://danziger.com/?p=573",
+      "original_url_http_status": "200 https://danziger.com/?p=573",
+      "legacy_path": "/?p=573",
+      "destination": "/article-archive.html#post-573",
+      "publisher": "Art+Auction",
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2008-08-01",
+      "verified_publication_issue": "August 2008",
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2008-08.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2008-08.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2008-08.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 44,
+      "title": "Deal Or No Deal",
+      "archive_date": "2008-06-01",
+      "slug": "44",
+      "original_url": "https://danziger.com/?p=44",
+      "original_url_http_status": "200 https://danziger.com/?p=44",
+      "legacy_path": "/?p=44",
+      "destination": "/article-archive.html#post-44",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2008-06-01",
+      "verified_publication_issue": "June 2008",
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2008-06.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2008-06.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2008-06.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2008-06.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 38,
+      "title": "The Material World",
+      "archive_date": "2008-04-01",
+      "slug": "the-material-world",
+      "original_url": "https://danziger.com/?p=38",
+      "original_url_http_status": "200 https://danziger.com/?p=38",
+      "legacy_path": "/?p=38",
+      "destination": "/article-archive.html#post-38",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": "April 2008",
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2008-04.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2008-04.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2008-04.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2008-04.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 571,
+      "title": "‘Til Death Do Us Art",
+      "archive_date": "2008-02-01",
+      "slug": "til-death-do-us-art",
+      "original_url": "https://danziger.com/?p=571",
+      "original_url_http_status": "200 https://danziger.com/?p=571",
+      "legacy_path": "/?p=571",
+      "destination": "/article-archive.html#post-571",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": "February 2008",
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2008-02.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2008-02.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2008-02.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2008-02.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 36,
+      "title": "At the Fair",
+      "archive_date": "2008-01-01",
+      "slug": "at-the-fair",
+      "original_url": "https://danziger.com/?p=36",
+      "original_url_http_status": "200 https://danziger.com/?p=36",
+      "legacy_path": "/?p=36",
+      "destination": "/article-archive.html#post-36",
+      "publisher": "Art+Auction",
+      "verified_byline": "Charles and Thomas Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": "December 2007",
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2008-01.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2008-01.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2008-01.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2008-01.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 76,
+      "title": "Dirty Pretty Things",
+      "archive_date": "2007-10-01",
+      "slug": "dirty-pretty-things",
+      "original_url": "https://danziger.com/?p=76",
+      "original_url_http_status": "200 https://danziger.com/?p=76",
+      "legacy_path": "/?p=76",
+      "destination": "/article-archive.html#post-76",
+      "publisher": "Art+Auction",
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": "2007-10-01",
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2007-10.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2007-10.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2007-10.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 569,
+      "title": "IS IT OR ISN’T IT?",
+      "archive_date": "2007-08-01",
+      "slug": "is-it-or-isnt-it",
+      "original_url": "https://danziger.com/?p=569",
+      "original_url_http_status": "200 https://danziger.com/?p=569",
+      "legacy_path": "/?p=569",
+      "destination": "/article-archive.html#post-569",
+      "publisher": "Art+Auction",
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2007-08.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2007-08.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2007-08.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 31,
+      "title": "Double Indemnity",
+      "archive_date": "2007-02-01",
+      "slug": "double-indemnity",
+      "original_url": "https://danziger.com/?p=31",
+      "original_url_http_status": "200 https://danziger.com/?p=31",
+      "legacy_path": "/?p=31",
+      "destination": "/article-archive.html#post-31",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2007-02.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2007-02.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2007-02.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2007-02.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 570,
+      "title": "FCRA Lawsuits",
+      "archive_date": "2007-02-01",
+      "slug": "fcra-lawsuits",
+      "original_url": "https://danziger.com/?p=570",
+      "original_url_http_status": "200 https://danziger.com/?p=570",
+      "legacy_path": "/?p=570",
+      "destination": "/article-archive.html#post-570",
+      "publisher": "Firm client bulletin",
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/clientbulletin/2007-02_FCRA_Lawsuits.pdf",
+          "http_check": "404 text/html https://danziger.com/clientbulletin/2007-02_FCRA_Lawsuits.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/clientbulletin/2007-02_FCRA_Lawsuits.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 568,
+      "title": "The Proper Pedigree",
+      "archive_date": "2006-12-01",
+      "slug": "the-proper-pedigree",
+      "original_url": "https://danziger.com/?p=568",
+      "original_url_http_status": "200 https://danziger.com/?p=568",
+      "legacy_path": "/?p=568",
+      "destination": "/article-archive.html#post-568",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2006-12.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2006-12.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2006-12.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2006-12.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 33,
+      "title": "LLC Publication Requirements",
+      "archive_date": "2006-11-01",
+      "slug": "llc-publication-requirements",
+      "original_url": "https://danziger.com/?p=33",
+      "original_url_http_status": "200 https://danziger.com/?p=33",
+      "legacy_path": "/?p=33",
+      "destination": "/article-archive.html#post-33",
+      "publisher": "Firm client bulletin",
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/clientbulletin/2006-11_LLC_Publication_Requirements.pdf",
+          "http_check": "404 text/html https://danziger.com/clientbulletin/2006-11_LLC_Publication_Requirements.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/clientbulletin/2006-11_LLC_Publication_Requirements.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 567,
+      "title": "Hidden Hazards",
+      "archive_date": "2006-10-01",
+      "slug": "hidden-hazards",
+      "original_url": "https://danziger.com/?p=567",
+      "original_url_http_status": "200 https://danziger.com/?p=567",
+      "legacy_path": "/?p=567",
+      "destination": "/article-archive.html#post-567",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2006-10.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2006-10.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2006-10.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2006-10.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 566,
+      "title": "The Perils of Consigning",
+      "archive_date": "2006-08-01",
+      "slug": "the-perils-of-consigning",
+      "original_url": "https://danziger.com/?p=566",
+      "original_url_http_status": "200 https://danziger.com/?p=566",
+      "legacy_path": "/?p=566",
+      "destination": "/article-archive.html#post-566",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2006-08.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2006-08.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2006-08.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2006-08.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 565,
+      "title": "But is it Art?",
+      "archive_date": "2006-05-01",
+      "slug": "but-is-it-art",
+      "original_url": "https://danziger.com/?p=565",
+      "original_url_http_status": "200 https://danziger.com/?p=565",
+      "legacy_path": "/?p=565",
+      "destination": "/article-archive.html#post-565",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2006-05.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2006-05.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2006-05.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2006-05.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 564,
+      "title": "Reversal of Fortune",
+      "archive_date": "2006-03-01",
+      "slug": "reversal-of-fortune",
+      "original_url": "https://danziger.com/?p=564",
+      "original_url_http_status": "200 https://danziger.com/?p=564",
+      "legacy_path": "/?p=564",
+      "destination": "/article-archive.html#post-564",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2006-03.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2006-03.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2006-03.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2006-03.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 563,
+      "title": "On Sacred Ground",
+      "archive_date": "2006-01-01",
+      "slug": "on-sacred-ground",
+      "original_url": "https://danziger.com/?p=563",
+      "original_url_http_status": "200 https://danziger.com/?p=563",
+      "legacy_path": "/?p=563",
+      "destination": "/article-archive.html#post-563",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2006-01.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2006-01.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2006-01.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2006-01.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 562,
+      "title": "Double Dealing",
+      "archive_date": "2005-11-01",
+      "slug": "double-dealing",
+      "original_url": "https://danziger.com/?p=562",
+      "original_url_http_status": "200 https://danziger.com/?p=562",
+      "legacy_path": "/?p=562",
+      "destination": "/article-archive.html#post-562",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2005-11.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2005-11.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2005-11.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2005-11.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 561,
+      "title": "New Frontiers",
+      "archive_date": "2005-09-01",
+      "slug": "new-frontiers",
+      "original_url": "https://danziger.com/?p=561",
+      "original_url_http_status": "200 https://danziger.com/?p=561",
+      "legacy_path": "/?p=561",
+      "destination": "/article-archive.html#post-561",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2005-09.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2005-09.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2005-09.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2005-09.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 560,
+      "title": "Dangerous Liaisons",
+      "archive_date": "2005-05-01",
+      "slug": "dangerous-liaisons",
+      "original_url": "https://danziger.com/?p=560",
+      "original_url_http_status": "200 https://danziger.com/?p=560",
+      "legacy_path": "/?p=560",
+      "destination": "/article-archive.html#post-560",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2005-05.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2005-05.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2005-05.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2005-05.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 559,
+      "title": "Moral Grounds",
+      "archive_date": "2005-03-01",
+      "slug": "moral-grounds",
+      "original_url": "https://danziger.com/?p=559",
+      "original_url_http_status": "200 https://danziger.com/?p=559",
+      "legacy_path": "/?p=559",
+      "destination": "/article-archive.html#post-559",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2005-03.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2005-03.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2005-03.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2005-03.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 558,
+      "title": "Playing by the Rules",
+      "archive_date": "2005-01-01",
+      "slug": "playing-by-the-rules",
+      "original_url": "https://danziger.com/?p=558",
+      "original_url_http_status": "200 https://danziger.com/?p=558",
+      "legacy_path": "/?p=558",
+      "destination": "/article-archive.html#post-558",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2005-01.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2005-01.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2005-01.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2005-01.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 557,
+      "title": "Virtual Reality",
+      "archive_date": "2004-11-01",
+      "slug": "virtual-reality",
+      "original_url": "https://danziger.com/?p=557",
+      "original_url_http_status": "200 https://danziger.com/?p=557",
+      "legacy_path": "/?p=557",
+      "destination": "/article-archive.html#post-557",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2004-11.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2004-11.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2004-11.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2004-11.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 556,
+      "title": "Points of No Return",
+      "archive_date": "2004-09-01",
+      "slug": "points-of-no-return",
+      "original_url": "https://danziger.com/?p=556",
+      "original_url_http_status": "200 https://danziger.com/?p=556",
+      "legacy_path": "/?p=556",
+      "destination": "/article-archive.html#post-556",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2004-09.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2004-09.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2004-09.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2004-09.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 555,
+      "title": "Murky Waters",
+      "archive_date": "2004-06-01",
+      "slug": "murky-waters",
+      "original_url": "https://danziger.com/?p=555",
+      "original_url_http_status": "200 https://danziger.com/?p=555",
+      "legacy_path": "/?p=555",
+      "destination": "/article-archive.html#post-555",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2004-06.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2004-06.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2004-06.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2004-06.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 79,
+      "title": "The Big Picture",
+      "archive_date": "2004-05-01",
+      "slug": "the-big-picture",
+      "original_url": "https://danziger.com/?p=79",
+      "original_url_http_status": "200 https://danziger.com/?p=79",
+      "legacy_path": "/?p=79",
+      "destination": "/article-archive.html#post-79",
+      "publisher": null,
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [],
+      "original_content_links": [],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 83,
+      "title": "Obscene Or Not Obscene",
+      "archive_date": "2004-04-01",
+      "slug": "obscene-or-not-obscene",
+      "original_url": "https://danziger.com/?p=83",
+      "original_url_http_status": "200 https://danziger.com/?p=83",
+      "legacy_path": "/?p=83",
+      "destination": "/article-archive.html#post-83",
+      "publisher": null,
+      "verified_byline": null,
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": null,
+      "wordpress_author_id": 1,
+      "original_asset_links": [],
+      "original_content_links": [],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 71,
+      "title": "House Rules",
+      "archive_date": "2004-03-01",
+      "slug": "house-rules",
+      "original_url": "https://danziger.com/?p=71",
+      "original_url_http_status": "200 https://danziger.com/?p=71",
+      "legacy_path": "/?p=71",
+      "destination": "/article-archive.html#post-71",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2004-03.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2004-03.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2004-03.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2004-03.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 70,
+      "title": "Powers of Deduction",
+      "archive_date": "2004-02-01",
+      "slug": "powers-of-deduction",
+      "original_url": "https://danziger.com/?p=70",
+      "original_url_http_status": "200 https://danziger.com/?p=70",
+      "legacy_path": "/?p=70",
+      "destination": "/article-archive.html#post-70",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2004-02.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2004-02.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2004-02.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2004-02.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 69,
+      "title": "Artistic License",
+      "archive_date": "2004-01-01",
+      "slug": "artistic-license",
+      "original_url": "https://danziger.com/?p=69",
+      "original_url_http_status": "200 https://danziger.com/?p=69",
+      "legacy_path": "/?p=69",
+      "destination": "/article-archive.html#post-69",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2004-01.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2004-01.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2004-01.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2004-01.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 68,
+      "title": "The Origin of Species",
+      "archive_date": "2003-12-01",
+      "slug": "the-origin-of-species",
+      "original_url": "https://danziger.com/?p=68",
+      "original_url_http_status": "200 https://danziger.com/?p=68",
+      "legacy_path": "/?p=68",
+      "destination": "/article-archive.html#post-68",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2003-12.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2003-12.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2003-12.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2003-12.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 67,
+      "title": "Loan Security",
+      "archive_date": "2003-11-01",
+      "slug": "loan-security",
+      "original_url": "https://danziger.com/?p=67",
+      "original_url_http_status": "200 https://danziger.com/?p=67",
+      "legacy_path": "/?p=67",
+      "destination": "/article-archive.html#post-67",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2003-11.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2003-11.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2003-11.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2003-11.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 66,
+      "title": "Evaluation Risks",
+      "archive_date": "2003-10-01",
+      "slug": "evaluation-risks",
+      "original_url": "https://danziger.com/?p=66",
+      "original_url_http_status": "200 https://danziger.com/?p=66",
+      "legacy_path": "/?p=66",
+      "destination": "/article-archive.html#post-66",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2003-10.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2003-10.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2003-10.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2003-10.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 65,
+      "title": "Hot Stuff",
+      "archive_date": "2003-07-01",
+      "slug": "hot-stuff",
+      "original_url": "https://danziger.com/?p=65",
+      "original_url_http_status": "200 https://danziger.com/?p=65",
+      "legacy_path": "/?p=65",
+      "destination": "/article-archive.html#post-65",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2003-07.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2003-07.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2003-07.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2003-07.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 64,
+      "title": "Selling Smart",
+      "archive_date": "2003-06-01",
+      "slug": "selling-smart",
+      "original_url": "https://danziger.com/?p=64",
+      "original_url_http_status": "200 https://danziger.com/?p=64",
+      "legacy_path": "/?p=64",
+      "destination": "/article-archive.html#post-64",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2003-06.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2003-06.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2003-06.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2003-06.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 63,
+      "title": "High Anxiety",
+      "archive_date": "2003-05-01",
+      "slug": "high-anxiety",
+      "original_url": "https://danziger.com/?p=63",
+      "original_url_http_status": "200 https://danziger.com/?p=63",
+      "legacy_path": "/?p=63",
+      "destination": "/article-archive.html#post-63",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2003-05.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2003-05.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2003-05.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2003-05.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 62,
+      "title": "Image Control",
+      "archive_date": "2003-03-01",
+      "slug": "image-control",
+      "original_url": "https://danziger.com/?p=62",
+      "original_url_http_status": "200 https://danziger.com/?p=62",
+      "legacy_path": "/?p=62",
+      "destination": "/article-archive.html#post-62",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2003-04.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2003-04.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2003-04.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2003-04.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 61,
+      "title": "Road to Recovery",
+      "archive_date": "2003-02-01",
+      "slug": "road-to-recovery",
+      "original_url": "https://danziger.com/?p=61",
+      "original_url_http_status": "200 https://danziger.com/?p=61",
+      "legacy_path": "/?p=61",
+      "destination": "/article-archive.html#post-61",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2003-02.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2003-02.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2003-02.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2003-02.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    },
+    {
+      "wordpress_post_id": 60,
+      "title": "Crop Buster",
+      "archive_date": "2003-01-01",
+      "slug": "crop-buster",
+      "original_url": "https://danziger.com/?p=60",
+      "original_url_http_status": "200 https://danziger.com/?p=60",
+      "legacy_path": "/?p=60",
+      "destination": "/article-archive.html#post-60",
+      "publisher": "Art+Auction",
+      "verified_byline": "Thomas and Charles Danziger",
+      "verified_publisher_url": null,
+      "verified_publisher_date": null,
+      "verified_publication_issue": null,
+      "byline_pdf_source": "http://www.danziger.com/brothersinlaw/2003-01.pdf",
+      "wordpress_author_id": 1,
+      "original_asset_links": [
+        {
+          "url": "http://www.danziger.com/brothersinlaw/2003-01.pdf",
+          "http_check": "206 application/pdf https://danziger.com/brothersinlaw/2003-01.pdf"
+        }
+      ],
+      "original_content_links": [
+        "http://www.danziger.com/brothersinlaw/2003-01.pdf"
+      ],
+      "publication_rights": "verify before republication"
+    }
+  ]
+}
