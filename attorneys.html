@@ -13,6 +13,15 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" />
   <link rel="stylesheet" href="assets/css/styles.css?v=16" />
+<style>
+    .attorney-portrait { margin:0 0 1.5rem; width:100%;max-width:220px; }
+    .attorney-portrait img { width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;display:block;border:1px solid var(--rule); }
+    .attorney-portrait--kate { aspect-ratio:4/5; overflow:hidden; }
+    .attorney-portrait--kate img { object-position:50% 36%; transform:scale(1.15);transform-origin:center; }
+    .attorney-portrait figcaption { font-size:.63rem;color:var(--ink-muted);line-height:1.35;margin-top:.35rem; }
+    @media (max-width:900px) { .attorney-portrait { max-width:180px;margin:0 auto 1.2rem; } }
+  </style>
+<meta name="robots" content="noindex,nofollow" />
 </head>
 <body>
 
@@ -86,10 +95,7 @@
 
         <article class="attorney" id="thomas-danziger">
           <div class="attorney-meta">
-            <div class="attorney-plate" aria-hidden="true">
-              <span class="plate-initials">TCD</span>
-              <span class="plate-rule"></span>
-            </div>
+            <figure class="attorney-portrait"><img src="assets/img/attorneys/thomas-danziger.jpg" alt="AI-assisted portrait of Thomas C. Danziger" loading="lazy" width="800" height="1000" /></figure>
             <h3 class="attorney-name">Thomas C. Danziger</h3>
             <p class="attorney-role">Partner</p>
             <a href="mailto:thomas@danziger.com" class="attorney-email">thomas@danziger.com</a>
@@ -104,10 +110,7 @@
 
         <article class="attorney" id="bradley-muro">
           <div class="attorney-meta">
-            <div class="attorney-plate" aria-hidden="true">
-              <span class="plate-initials">BJM</span>
-              <span class="plate-rule"></span>
-            </div>
+            <figure class="attorney-portrait"><img src="assets/img/attorneys/bradley-muro.jpg" alt="AI-assisted portrait of Bradley J. Muro" loading="lazy" width="800" height="1000" /></figure>
             <h3 class="attorney-name">Bradley J. Muro</h3>
             <p class="attorney-role">Partner</p>
             <a href="mailto:brad@danziger.com" class="attorney-email">brad@danziger.com</a>
@@ -122,10 +125,7 @@
 
         <article class="attorney" id="charles-danziger">
           <div class="attorney-meta">
-            <div class="attorney-plate" aria-hidden="true">
-              <span class="plate-initials">CTD</span>
-              <span class="plate-rule"></span>
-            </div>
+            <figure class="attorney-portrait"><img src="assets/img/attorneys/charles-danziger.jpg" alt="AI-assisted portrait of Charles T. Danziger" loading="lazy" width="800" height="1000" /></figure>
             <h3 class="attorney-name">Charles T. Danziger</h3>
             <p class="attorney-role">Partner</p>
             <a href="mailto:charles@danziger.com" class="attorney-email">charles@danziger.com</a>
@@ -168,10 +168,7 @@
 
         <article class="attorney" id="steven-rosenberg">
           <div class="attorney-meta">
-            <div class="attorney-plate" aria-hidden="true">
-              <span class="plate-initials">SR</span>
-              <span class="plate-rule"></span>
-            </div>
+            <figure class="attorney-portrait"><img src="assets/img/attorneys/steven-rosenberg.jpg" alt="AI-assisted portrait of Steven Rosenberg" loading="lazy" width="800" height="1000" /></figure>
             <h3 class="attorney-name">Steven Rosenberg</h3>
             <p class="attorney-role">Counsel</p>
             <a href="mailto:steven.rosenberg@danziger.com" class="attorney-email">steven.rosenberg@danziger.com</a>
@@ -185,10 +182,7 @@
 
         <article class="attorney" id="kate-rhie">
           <div class="attorney-meta">
-            <div class="attorney-plate" aria-hidden="true">
-              <span class="plate-initials">KYR</span>
-              <span class="plate-rule"></span>
-            </div>
+            <figure class="attorney-portrait attorney-portrait--kate"><img src="assets/img/attorneys/kate-rhie.png" alt="Kate Yuhkyoung Rhie portrait" loading="lazy" width="800" height="1000" /></figure>
             <h3 class="attorney-name">Kate Yuhkyoung Rhie</h3>
             <p class="attorney-role">Of Counsel</p>
             <a href="mailto:rhie@danziger.com" class="attorney-email">rhie@danziger.com</a>
@@ -238,7 +232,7 @@
           </ul>
         </div>
       </div>
-      <p class="footer-advertising">Attorney Advertising. This website is provided for general informational purposes only and does not constitute legal advice. Reading or using this material does not create an attorney-client relationship.</p>
+      <p class="footer-advertising">This website is provided for general informational purposes only and does not constitute legal advice. Reading or using this material does not create an attorney-client relationship.</p>
       <div class="footer-bottom">
         <p>&copy; 2026 Danziger, Danziger &amp; Muro, LLP. All rights reserved.</p>
         <p class="recognition">Ranked in Art &amp; Cultural Property Law, Chambers HNW.</p>
