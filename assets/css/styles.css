@@ -1931,8 +1931,9 @@ strong { font-weight: 600; }
   transition: transform var(--t-base);
 }
 
-@media (max-width: 900px) {
-  .nav-toggle { display: flex; }
+@media (max-width: 1200px) {
+  .header-inner { height: 64px; gap: 1rem; }
+  .nav-toggle { display: flex; flex: 0 0 44px; }
   .nav-cluster { display: none; }
 
   .site-header.menu-open .nav-toggle .bar:first-child { transform: translateY(4px) rotate(45deg); }
@@ -2100,7 +2101,7 @@ strong { font-weight: 600; }
 
 /* Dropdown settles into place rather than merely fading.
    Desktop only: the mobile menu renders it statically. */
-@media (min-width: 901px) {
+@media (min-width: 1201px) {
   .nav-dropdown {
     transform: translateX(-50%) translateY(8px);
     transition:
@@ -2241,6 +2242,8 @@ strong { font-weight: 600; }
 .practice-detail .page-header { padding: 3.4rem 0 2.6rem; }
 @media (max-width: 900px) {
   .practice-detail .page-header { padding: 2.4rem 0 2rem; }
+}
+@media (max-width: 1200px) {
   .site-header.menu-open .nav-cluster {
     max-height: calc(100vh - 5rem);
     max-height: calc(100dvh - 5rem);
@@ -2251,3 +2254,15 @@ strong { font-weight: 600; }
 }
 .image-credit { margin: 0.6rem 0 0; font-size: 0.7rem; line-height: 1.4; color: var(--ink-faint); text-align: right; }
 .image-credit a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Keep all navigation, including both translations, inside the desktop header. */
+@media (min-width: 1201px) {
+  .header-inner { gap: 1rem; }
+  .primary-nav { gap: 1rem; }
+  .primary-nav > a,
+  .primary-nav .has-dropdown > a { font-size: 0.70rem; letter-spacing: 0.16em; }
+  .lang-toggle { margin-left: 0.85rem; padding-left: 0.85rem; gap: 0.75rem; }
+}
+@media (max-width: 440px) {
+  .wordmark-name { font-size: clamp(0.88rem, 4vw, 1.16rem); white-space: normal; }
+}
