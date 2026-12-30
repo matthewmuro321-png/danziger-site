@@ -2233,3 +2233,11 @@ strong { font-weight: 600; }
 @media (max-width: 440px) {
   .wordmark-name { font-size: clamp(0.88rem, 4vw, 1.16rem); white-space: normal; }
 }
+
+/* Center a partial desktop client row with exactly two entries. */
+@media (min-width: 901px) {
+  .client-grid { border: 0; }
+  .client-grid > li:nth-child(-n+4) { border-top: 1px solid var(--rule); }
+  .client-grid > li:nth-child(4n+1) { border-left: 1px solid var(--rule); }
+  .client-grid > li:nth-child(4n+1):nth-last-child(2) { grid-column: 2; }
+}
