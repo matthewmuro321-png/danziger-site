@@ -2236,3 +2236,18 @@ strong { font-weight: 600; }
 
 /* ── Awards page sections (top padding consistent with other interior sections) ── */
 .awards-section { padding-top: 3.5rem; }
+
+/* Practice detail pages now lead directly into the substantive overview. */
+.practice-detail .page-header { padding: 3.4rem 0 2.6rem; }
+@media (max-width: 900px) {
+  .practice-detail .page-header { padding: 2.4rem 0 2rem; }
+  .site-header.menu-open .nav-cluster {
+    max-height: calc(100vh - 5rem);
+    max-height: calc(100dvh - 5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .site-header.menu-open .nav-dropdown a { white-space: normal; }
+}
+.image-credit { margin: 0.6rem 0 0; font-size: 0.7rem; line-height: 1.4; color: var(--ink-faint); text-align: right; }
+.image-credit a { text-decoration: underline; text-underline-offset: 2px; }

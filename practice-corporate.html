@@ -12,9 +12,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=14" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=15" />
 </head>
-<body>
+<body class="practice-detail">
 
   <!-- ── Header ── -->
   <header class="site-header">
@@ -29,15 +29,16 @@
           <div class="nav-item has-dropdown">
             <a href="practices.html" class="is-active">Practices</a>
             <div class="nav-dropdown" role="menu" aria-label="Practice areas">
-              <a href="practice-corporate.html" role="menuitem">Corporate Law &amp; General Counsel</a>
-              <a href="practice-ma.html" role="menuitem">Private M&amp;A</a>
-              <a href="practice-startups.html" role="menuitem">Startups &amp; Venture Capital</a>
               <a href="practice-art.html" role="menuitem">Art Law</a>
               <a href="practice-brand.html" role="menuitem">Brand, Licensing &amp; Publicity Rights</a>
-              <a href="practice-real-estate.html" role="menuitem">Real Estate</a>
-              <a href="practice-hospitality.html" role="menuitem">Hospitality</a>
+              <a href="practice-governance.html" role="menuitem">Corporate Governance &amp; Board Advisory</a>
+              <a href="practice-corporate.html" role="menuitem" aria-current="page">Corporate Law &amp; General Counsel</a>
               <a href="practice-employment.html" role="menuitem">Executive Compensation &amp; Employment</a>
               <a href="practice-family-office.html" role="menuitem">Family Office</a>
+              <a href="practice-hospitality.html" role="menuitem">Hospitality</a>
+              <a href="practice-ma.html" role="menuitem">Private M&amp;A</a>
+              <a href="practice-real-estate.html" role="menuitem">Real Estate</a>
+              <a href="practice-startups.html" role="menuitem">Startups &amp; Venture Capital</a>
             </div>
           </div>
           <a href="articles.html">Articles</a>
@@ -62,9 +63,9 @@
     <section class="page-hero" aria-hidden="true">
       <div class="container">
         <div class="hero-image">
-          <img src="assets/img/heroes/center-startup.jpg" alt="Office workspace overlooking New York high-rises" loading="eager" />
+          <img src="assets/img/heroes/corporate-advisory.jpg" alt="Illustrative professionals reviewing business documents" loading="eager" />
         </div>
-        </div>
+      </div>
     </section>
 
     <!-- ── Page header ── -->
@@ -72,7 +73,7 @@
       <div class="container">
         <p class="eyebrow">Practice Areas</p>
         <h1 id="page-title" class="display">Corporate &amp; <em>Securities</em>.</h1>
-        <p class="lede">A substantial part of the firm's work involves corporate transactions, including mergers and acquisitions, joint ventures, and financings, for closely-held businesses, investors, and the U.S. operations of foreign enterprises. We serve as outside general counsel across industries including luxury retail, hospitality, and consumer brands, and advise founders and emerging companies from formation and capital raising through exit.</p>
+
       </div>
     </section>
 
@@ -80,11 +81,11 @@
     <div class="container">
       <nav class="anchor-nav" aria-label="Sections">
         <span class="anchor-label">On this page</span>
-        <a href="#services">Services</a>
+        <a href="#services">Overview</a>
         <a href="#emerging">Emerging Companies &amp; VC</a>
         <a href="#ma">Mergers &amp; Acquisitions</a>
         <a href="#insights">Insights</a>
-        <a href="#transactions">Transactions</a>
+
       </nav>
     </div>
 
@@ -92,20 +93,20 @@
     <section class="center-section" id="services" aria-labelledby="services-heading">
       <div class="container">
         <header class="section-header">
-          <h2 id="services-heading" class="section-label">What We Do</h2>
+          <h2 id="services-heading" class="section-label">Overview</h2>
         </header>
         <div class="prose" style="margin-bottom:2.5rem;">
-          <p>From entity formation through the closing of a financing (or the sale of a company), the firm provides integrated counsel across corporate, securities, employment, and intellectual property. Our attorneys have represented both buyers and sellers, borrowers and lenders, and founders and the investors who back them, in domestic and cross-border transactions alike.</p>
+          <p>We advise companies, investors, and business owners on corporate transactions and ongoing legal matters, from entity formation and financing through a sale or other exit. Our attorneys have represented both buyers and sellers, borrowers and lenders, and founders and the investors who back them, in domestic and cross-border transactions alike.</p>
         </div>
         <ol class="service-list">
-          <li><span class="num">01</span>Entity formation &amp; governance</li>
-          <li><span class="num">02</span>Founder &amp; employee equity structuring</li>
-          <li><span class="num">03</span>Convertible notes &amp; SAFE rounds</li>
-          <li><span class="num">04</span>Series A and later preferred financings</li>
-          <li><span class="num">05</span>Joint ventures &amp; strategic partnerships</li>
-          <li><span class="num">06</span>Licensing, distribution &amp; IP protection</li>
-          <li><span class="num">07</span>Employment &amp; executive compensation</li>
-          <li><span class="num">08</span>Exit transactions (M&amp;A, sale, wind-down)</li>
+          <li><span class="num">01</span>Convertible notes &amp; SAFE rounds</li>
+          <li><span class="num">02</span>Employment &amp; executive compensation</li>
+          <li><span class="num">03</span>Entity formation &amp; governance</li>
+          <li><span class="num">04</span>Exit transactions (M&amp;A, sale, wind-down)</li>
+          <li><span class="num">05</span>Founder &amp; employee equity structuring</li>
+          <li><span class="num">06</span>Joint ventures &amp; strategic partnerships</li>
+          <li><span class="num">07</span>Licensing, distribution &amp; IP protection</li>
+          <li><span class="num">08</span>Series A and later preferred financings</li>
         </ol>
       </div>
     </section>
@@ -122,10 +123,6 @@
         <div class="prose">
           <p><strong>For founders and emerging companies.</strong> The decisions made in the first month are the most expensive to unwind: entity type, state of incorporation, founder vesting, the option pool, and a clean cap table from day one. We set founders up on the structure that institutional capital expects, help them raise on SAFEs and priced rounds without giving away what matters at the next round, and guide them through scaling, equity compensation, IP ownership, and eventual liquidity through M&amp;A or the public markets.</p>
           <p><strong>For investors and funds.</strong> We form venture funds across the size and strategy spectrum, build the organizational documents that govern fee, carry, LP rights, and regulatory posture, and execute investments quickly without letting velocity become exposure. We support funds across the full arc: investment execution, regulatory and Investment Adviser Act compliance, portfolio and follow-on matters, and fund-level liquidity through secondaries, distributions, and orderly wind-downs.</p>
-        </div>
-        <div class="placeholder-block" style="margin-top:2rem;">
-          <strong>[Optional: Add Proof Points]</strong>
-          Brad's deck suggests a metrics band here, e.g. "$X billion in venture financings closed," "N funds formed," "N companies represented through exit." Add specific, current figures if the firm wishes to feature them.
         </div>
       </div>
     </section>
@@ -152,22 +149,10 @@
           <h2 id="insights-heading" class="section-label">Insights</h2>
         </header>
         <ul class="insights-list">
-          <li><a href="article-ny-llc.html"><span class="t">Forming and Maintaining a New York LLC</span><span class="y">2026</span></a></li>
-          <li><a href="article-joint-ventures.html"><span class="t">Negotiating a Joint Venture</span><span class="y">2021</span></a></li>
-          <li><a href="article-50-50.html"><span class="t">50:50 Partnerships and LLCs</span><span class="y">2019</span></a></li>
+          <li><a href="article-50-50.html"><span class="t">50:50 Partnerships and LLCs</span></a></li>
+          <li><a href="article-ny-llc.html"><span class="t">Forming and Maintaining a New York LLC</span></a></li>
+          <li><a href="article-joint-ventures.html"><span class="t">Negotiating a Joint Venture</span></a></li>
         </ul>
-      </div>
-    </section>
-
-    <!-- ── Representative transactions ── -->
-    <section class="center-section" id="transactions" aria-labelledby="transactions-heading">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="transactions-heading" class="section-label">Representative Transactions</h2>
-        </header>
-        <div class="prose">
-          <p class="rep-tx-note">Representative transactions for this practice will be added here shortly.</p>
-        </div>
       </div>
     </section>
 

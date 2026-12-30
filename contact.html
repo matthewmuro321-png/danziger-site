@@ -7,12 +7,89 @@
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
-    <title>Contact &middot; Danziger, Danziger &amp; Muro, LLP</title>
+  <title>Contact &middot; Danziger, Danziger &amp; Muro, LLP</title>
   <meta name="description" content="445 Park Avenue, 13th Floor, New York, NY 10022. Telephone 212.754.7000. Email info@danziger.com." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" />
-  <link rel="stylesheet" href="assets/css/styles.css?v=14" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=15" />
+  <style>
+    .contact-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: start;
+      padding-bottom: 1rem;
+    }
+    .contact-grid > * { min-width: 0; }
+    .contact-panel .section-header {
+      display: block;
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.85rem;
+    }
+    .contact-panel .section-label {
+      line-height: 1.5;
+      letter-spacing: 0.2em;
+    }
+    .contact-panel .address-display { overflow-wrap: anywhere; }
+    .contact-panel .contact-value { min-width: 0; overflow-wrap: anywhere; }
+    .contact-panel .contact-value a,
+    .contact-panel .languages-note a,
+    .contact-panel .form-note a {
+      text-decoration: underline;
+      text-underline-offset: 0.16em;
+      text-decoration-thickness: 1px;
+    }
+    .contact-panel .contact-form {
+      padding: clamp(1rem, 3vw, 2.2rem);
+    }
+    .contact-panel .contact-form [hidden],
+    .contact-panel .contact-form[hidden] { display: none; }
+    .contact-panel .form-intro {
+      margin-bottom: 1.5rem;
+      font-size: 0.92rem;
+      line-height: 1.65;
+    }
+    .contact-panel .contact-form input,
+    .contact-panel .contact-form textarea { width: 100%; min-width: 0; }
+    .contact-panel .contact-form button {
+      max-width: 100%;
+      padding: 0.9rem 1.2rem;
+      line-height: 1.5;
+      letter-spacing: 0.14em;
+    }
+    .contact-panel .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.65rem 0.9rem;
+    }
+    .contact-panel .contact-form .copy-button {
+      color: var(--ink);
+      background: transparent;
+      border-color: var(--rule-strong);
+    }
+    .contact-panel .contact-form .copy-button:hover {
+      color: var(--paper);
+      background: var(--ink);
+    }
+    .contact-panel .form-status {
+      margin-top: 1.1rem;
+      color: var(--ink);
+      font-size: 0.88rem;
+      line-height: 1.55;
+    }
+    .contact-panel .form-status:empty { display: none; }
+    .contact-panel .form-note { line-height: 1.6; }
+    @media (max-width: 900px) {
+      .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+    }
+    @media (max-width: 420px) {
+      .contact-panel .contact-list li { flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+      .contact-panel .contact-label { width: auto; flex-basis: 100%; }
+      .contact-panel .form-actions { align-items: stretch; flex-direction: column; }
+      .contact-panel .form-actions button { width: 100%; }
+    }
+  </style>
 </head>
 <body>
 
@@ -29,15 +106,16 @@
           <div class="nav-item has-dropdown">
             <a href="practices.html">Practices</a>
             <div class="nav-dropdown" role="menu" aria-label="Practice areas">
-              <a href="practice-corporate.html" role="menuitem">Corporate Law &amp; General Counsel</a>
-              <a href="practice-ma.html" role="menuitem">Private M&amp;A</a>
-              <a href="practice-startups.html" role="menuitem">Startups &amp; Venture Capital</a>
               <a href="practice-art.html" role="menuitem">Art Law</a>
               <a href="practice-brand.html" role="menuitem">Brand, Licensing &amp; Publicity Rights</a>
-              <a href="practice-real-estate.html" role="menuitem">Real Estate</a>
-              <a href="practice-hospitality.html" role="menuitem">Hospitality</a>
+              <a href="practice-governance.html" role="menuitem">Corporate Governance &amp; Board Advisory</a>
+              <a href="practice-corporate.html" role="menuitem">Corporate Law &amp; General Counsel</a>
               <a href="practice-employment.html" role="menuitem">Executive Compensation &amp; Employment</a>
               <a href="practice-family-office.html" role="menuitem">Family Office</a>
+              <a href="practice-hospitality.html" role="menuitem">Hospitality</a>
+              <a href="practice-ma.html" role="menuitem">Private M&amp;A</a>
+              <a href="practice-real-estate.html" role="menuitem">Real Estate</a>
+              <a href="practice-startups.html" role="menuitem">Startups &amp; Venture Capital</a>
             </div>
           </div>
           <a href="articles.html">Articles</a>
@@ -81,8 +159,10 @@
       <div class="container">
         <div class="contact-grid">
 
-          <div class="contact-info">
-            <h2 id="contact-heading" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">Contact Information</h2>
+          <div class="contact-info contact-panel">
+            <header class="section-header">
+              <h2 id="contact-heading" class="section-label">Contact information</h2>
+            </header>
 
             <address class="address-display" style="font-style: normal;">
               Danziger, Danziger &amp; Muro, LLP<br />
@@ -111,80 +191,52 @@
             </div>
           </div>
 
-          <div class="minimap" aria-label="Map of 445 Park Avenue, between East 56th and East 57th Streets">
-            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="map-title map-desc">
-              <title id="map-title">445 Park Avenue</title>
-              <desc id="map-desc">A stylized map showing 445 Park Avenue between East 56th and East 57th Streets in Midtown Manhattan.</desc>
-              <rect width="400" height="400" fill="#ffffff" />
-              <rect x="0" y="0" width="400" height="100" fill="#f2f6fb" opacity="0.5" />
-              <rect x="0" y="280" width="400" height="120" fill="#f2f6fb" opacity="0.5" />
-              <line x1="0" y1="100" x2="400" y2="100" stroke="#0e2340" stroke-width="1" />
-              <text x="22" y="92" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="14" fill="#51647f">East 57th Street</text>
-              <line x1="0" y1="280" x2="400" y2="280" stroke="#0e2340" stroke-width="1" />
-              <text x="22" y="298" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="14" fill="#51647f">East 56th Street</text>
-              <line x1="200" y1="0" x2="200" y2="400" stroke="#0e2340" stroke-width="1.6" />
-              <text x="212" y="200" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="14" fill="#51647f" transform="rotate(90 212 200)">Park Avenue</text>
-              <circle cx="184" cy="190" r="34" fill="none" stroke="#1a5bc5" stroke-width="0.5" opacity="0.18" />
-              <circle cx="184" cy="190" r="22" fill="none" stroke="#1a5bc5" stroke-width="0.5" opacity="0.32" />
-              <circle cx="184" cy="190" r="12" fill="none" stroke="#1a5bc5" stroke-width="0.75" opacity="0.7" />
-              <circle cx="184" cy="190" r="6" fill="#1a5bc5" />
-              <line x1="172" y1="190" x2="100" y2="205" stroke="#1a5bc5" stroke-width="0.5" />
-              <text x="98" y="203" font-family="'Cormorant Garamond', serif" font-weight="500" font-size="22" fill="#1a5bc5" text-anchor="end">445</text>
-              <text x="98" y="223" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="12" fill="#1a5bc5" text-anchor="end">Park Avenue</text>
-              <text x="98" y="239" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="11" fill="#3e6cb4" text-anchor="end">13th Floor</text>
-              <g transform="translate(360, 50)" opacity="0.7">
-                <circle r="14" fill="none" stroke="#3e6cb4" stroke-width="0.5" />
-                <line x1="0" y1="-9" x2="0" y2="9" stroke="#3e6cb4" stroke-width="0.5" />
-                <line x1="-9" y1="0" x2="9" y2="0" stroke="#3e6cb4" stroke-width="0.4" />
-                <text x="0" y="-18" font-family="'Cormorant Garamond', serif" font-style="italic" font-size="10" fill="#3e6cb4" text-anchor="middle">N</text>
-              </g>
-            </svg>
-          </div>
+          <!-- The form runs entirely in the visitor's browser. It does not
+               transmit entries to a separate form provider or claim delivery. -->
+          <section class="contact-panel" aria-labelledby="inquiry-heading">
+            <header class="section-header">
+              <h2 id="inquiry-heading" class="section-label">Send us a message</h2>
+            </header>
+
+            <form id="inquiry-form" class="contact-form" action="mailto:info@danziger.com" method="post" enctype="text/plain" aria-describedby="inquiry-intro inquiry-note" hidden>
+              <p class="form-title">How can we help?</p>
+              <p id="inquiry-intro" class="form-intro">Complete the form to prepare an email to our firm. You can review and send the draft in your email app. All fields except phone are required.</p>
+
+              <div class="field">
+                <label for="cf-name">Name</label>
+                <input id="cf-name" name="name" type="text" placeholder="Your name" autocomplete="name" maxlength="120" required />
+              </div>
+
+              <div class="field">
+                <label for="cf-email">Email</label>
+                <input id="cf-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="254" required />
+              </div>
+
+              <div class="field">
+                <label for="cf-phone">Phone (optional)</label>
+                <input id="cf-phone" name="phone" type="tel" placeholder="212.000.0000" autocomplete="tel" maxlength="60" />
+              </div>
+
+              <div class="field">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" placeholder="Briefly describe your matter." maxlength="1000" required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit">Open email draft</button>
+                <button type="button" id="copy-inquiry" class="copy-button" hidden>Copy inquiry</button>
+              </div>
+              <p id="inquiry-status" class="form-status" role="status" aria-live="polite"></p>
+              <p id="inquiry-note" class="form-note">
+                Please do not include confidential or time-sensitive information until an attorney-client relationship has been established in writing. If your email app is not configured, you may contact us directly at <a href="mailto:info@danziger.com">info@danziger.com</a>.
+              </p>
+            </form>
+            <noscript>
+              <p>To send an inquiry, please email <a href="mailto:info@danziger.com">info@danziger.com</a>. Please do not include confidential or time-sensitive information.</p>
+            </noscript>
+          </section>
 
         </div>
-
-        <!-- ── Contact form ── -->
-        <section style="margin-top: 4rem;">
-          <header class="section-header">
-            <h2 class="section-label">Send Us a Message</h2>
-          </header>
-
-          <form class="contact-form" action="#" method="post" novalidate>
-            <p class="form-title">How can we help?</p>
-
-            <div class="field">
-              <label for="cf-name">Name</label>
-              <input id="cf-name" name="name" type="text" placeholder="Your name" />
-            </div>
-
-            <div class="field">
-              <label for="cf-email">Email</label>
-              <input id="cf-email" name="email" type="email" placeholder="you@example.com" />
-            </div>
-
-            <div class="field">
-              <label for="cf-phone">Phone (optional)</label>
-              <input id="cf-phone" name="phone" type="tel" placeholder="212.000.0000" />
-            </div>
-
-            <div class="field">
-              <label for="cf-message">Message</label>
-              <textarea id="cf-message" name="message" placeholder="Briefly describe your matter. Please do not include confidential information until an attorney-client relationship has been established."></textarea>
-            </div>
-
-            <button type="submit">Send Message</button>
-
-            <p class="form-note">
-              Please do not send us confidential or time-sensitive information until an attorney-client relationship has been established in writing. Information you send to us before that relationship is established may not be treated as confidential or privileged.
-            </p>
-          </form>
-
-          <!-- [Form Handling: developer note] This form is a visual placeholder. It does not yet
-               submit anywhere. To make it live: (1) point action="#" at a form service (Formspree,
-               Basin, Netlify Forms, or a custom endpoint), or (2) have the host add server-side
-               processing. Recommended: Netlify Forms if you deploy there. Just add
-               data-netlify="true" on the form element and Netlify handles the rest. -->
-        </section>
 
         <p id="disclaimer" class="disclaimer">The information on this website is provided for general informational purposes only and is not intended to constitute legal advice. Transmission of, or receipt of, any communication via this website (or any unsolicited email) does not create an attorney-client relationship between Danziger, Danziger &amp; Muro, LLP and the sender. Please do not send confidential information until such a relationship has been established in writing.</p>
       </div>
@@ -233,6 +285,67 @@
     </div>
   </footer>
 
+
+  <script>
+  (function () {
+    'use strict';
+    var form = document.getElementById('inquiry-form');
+    var status = document.getElementById('inquiry-status');
+    var copyButton = document.getElementById('copy-inquiry');
+    if (!form || !status || !copyButton) return;
+
+    function value(id) { return document.getElementById(id).value.trim(); }
+    function draftText() {
+      return [
+        'Name: ' + value('cf-name'),
+        'Email: ' + value('cf-email'),
+        'Phone: ' + (value('cf-phone') || 'Not provided'),
+        '',
+        'Message:',
+        value('cf-message')
+      ].join('\r\n');
+    }
+
+    function ready() {
+      var ids = ['cf-name', 'cf-message'];
+      for (var i = 0; i < ids.length; i++) {
+        var field = document.getElementById(ids[i]);
+        field.setCustomValidity(field.value.trim() ? '' : 'Please complete this field.');
+      }
+      return form.reportValidity();
+    }
+
+    form.addEventListener('input', function (event) {
+      if (event.target.setCustomValidity) event.target.setCustomValidity('');
+      status.textContent = '';
+    });
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      if (!ready()) return;
+      var draft = document.createElement('a');
+      draft.href = 'mailto:info@danziger.com?subject=' + encodeURIComponent('Website inquiry') +
+        '&body=' + encodeURIComponent(draftText());
+      // Opening a mail app is not the same as sending an email.
+      status.textContent = 'Your draft is ready to open in your email app. Please review and send it there. If no app opens, ' + (copyButton.hidden ? 'email info@danziger.com directly.' : 'use Copy inquiry and email info@danziger.com directly.');
+      draft.click();
+    });
+
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      copyButton.hidden = false;
+      copyButton.addEventListener('click', function () {
+        if (!ready()) return;
+        navigator.clipboard.writeText(draftText()).then(function () {
+          status.textContent = 'Inquiry copied. Paste it into an email to info@danziger.com, then review and send.';
+        }).catch(function () {
+          status.textContent = 'Your browser did not allow copying. Please select and copy your text or use Open email draft.';
+        });
+      });
+    }
+    // The direct email address remains available if JavaScript is unavailable.
+    form.hidden = false;
+  })();
+  </script>
 
   <!-- ddm-motion: scroll reveals, hero parallax, header state -->
   <script>
