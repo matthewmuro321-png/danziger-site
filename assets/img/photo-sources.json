@@ -1,17 +1,17 @@
 {
   "checked": "2026-12-30",
   "description": "Licensed stock photography of illustrative subjects. Photographs do not represent the firm, actual clients, matters or personnel.",
-  "license_info": "The Pexels license allows commercial website use and adaptations without mandatory attribution; the source links credit photographers.",
+  "license_info": "Photos from Pexels use the Pexels license. The Art Law photograph is from the original firm website, not Pexels; confirm its original rights and credit before production migration.",
   "photos": [
     {
       "practice": "art",
-      "asset": "heroes/photo-art-gallery.jpg",
-      "creator": "ArtHouse Studio",
-      "source_url": "https://www.pexels.com/photo/paintings-and-sculptures-in-museum-4588835/",
-      "publication_date": "2020-06-07",
-      "capture_metadata": "2018-04-06, Fujifilm GFX 50S",
-      "license": "https://www.pexels.com/license/",
-      "adaptation": "Cropped to 16:9 and resized to 1600 x 900 JPEG."
+      "asset": "heroes/original-home-art.jpg",
+      "creator": "Not identified on original firm website",
+      "source_url": "https://danziger.com/wp-content/uploads/2019/02/danziger2-042-e1549382384276.jpg",
+      "publication_date": "2019-02 (original website upload path)",
+      "capture_metadata": "Not provided on original website",
+      "license": "Existing firm website photograph reused at the firm contact’s request; original rights/credits to be confirmed before production migration.",
+      "adaptation": "Resized proportionally to 1800 pixels wide; framing preserved."
     },
     {
       "practice": "brand",
